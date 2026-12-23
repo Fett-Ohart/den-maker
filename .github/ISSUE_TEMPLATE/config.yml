@@ -1,0 +1,2 @@
+# Den Maker's own "Report this" button opens an issue that is already filled in, without the form
+blank_issues_enabled: true

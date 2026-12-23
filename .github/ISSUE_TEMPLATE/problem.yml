@@ -1,0 +1,32 @@
+name: Something went wrong
+description: Tell us what happened in Den Maker
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Everything here is public.** Please leave out passwords, email addresses and anything else that is private."
+  - type: textarea
+    id: did
+    attributes:
+      label: What did you do?
+      placeholder: I opened a room and dragged a table to the wall.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      placeholder: The table went through the wall.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Paste the log here
+      description: Look through it first and take out anything private.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Den Maker version and your system
+      placeholder: 0.1, Windows 11
