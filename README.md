@@ -2,7 +2,7 @@
 
 **Easy Game Room Editor**, by Rune Paw Games.
 
-Den Maker isn't out yet. This page is only for reports and for the list of changes. The program itself isn't here.
+This page is only for reports and for the list of changes. The program itself is on itch.io: https://rune-paw.itch.io/den-maker
 
 ## Something went wrong?
 
