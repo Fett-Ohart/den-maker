@@ -2,6 +2,23 @@
 
 The newest version is at the top, and older ones stay below it.
 
+## 0.12
+
+- "Make a proper room": Stachio puts beds and shelves to the walls, chairs to the tables and small things onto something. He asks first, and one Undo brings the old room back.
+- Teach Stachio your own words ("when I say cozy corner, ..."). You can read his notes and cross them out, and they stay on your computer.
+- Click any line in the log and Stachio explains it in plain words.
+- Dash, our mascot, opens the program. Any click or key skips him.
+- "Licences" in the main menu: our short terms, and the licence of every open-source part inside.
+- Large models go to GitHub on a slow connection too, a few at a time. If the connection drops, the next sync goes on with the files that are still missing.
+- It is easier to choose the GitHub repository.
+- The Village square, and every other place without a ceiling, has open sky in Play.
+- While nothing moves in the room, it is hardly drawn anew, so the graphics card gets a rest.
+- Windows: the window flickered on some computers. It is drawn in another way there now.
+- The first window fits the screen of a laptop.
+- Linux: "Run with dedicated graphics card" works on laptops with an NVIDIA card. When the window can't open or stays empty, Den Maker starts again by itself in another way.
+- Play drew a line too much of its clouds at some window sizes, which could end it on some NVIDIA cards.
+- Undo after removing something selects what came back.
+
 ## 0.11
 
 The first released version.
