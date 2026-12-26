@@ -2,6 +2,11 @@
 
 The newest version is at the top, and older ones stay below it.
 
+## 0.12.1
+
+- Undo leaves your basement alone. After you added a basement, a top floor or a side room, furnished it and came back up, Undo of an ordinary change could move that room to "Deleted rooms". If one of yours went there, press "Deleted rooms" under the list of rooms and bring it back.
+- Windows: opening and closing the program quickly a few times no longer brings the flicker back.
+
 ## 0.12
 
 - "Make a proper room": Stachio puts beds and shelves to the walls, chairs to the tables and small things onto something. He asks first, and one Undo brings the old room back.
